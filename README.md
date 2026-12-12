@@ -17,13 +17,13 @@
 
 - <b>Linux Projects (Basic Projects)</b>
 
-      -[Working With Files]
+  -[Working With Files]
 
 
 
 - <b>SQL Projects (Basic Projects)</b>
 
-      -[Working With Data/Tables]
+  -[Working With Data/Tables]
 
 
 
