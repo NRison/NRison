@@ -8,18 +8,22 @@
 <h2>👨‍💻 CyberSecurity Projects:</h2>
 
 - <b>Python Projects (Basic Projects)</b>
-    -[Port Scanner]
-    -[AI Guardrail Project]
+
+  -[Port Scanner]
+
+  -[AI Guardrail Project]
 
 
 
 - <b>Linux Projects (Basic Projects)</b>
-    -[Working With Files]
+
+      -[Working With Files]
 
 
 
 - <b>SQL Projects (Basic Projects)</b>
-    -[Working With Data/Tables]
+
+      -[Working With Data/Tables]
 
 
 
