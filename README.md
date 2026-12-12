@@ -3,7 +3,7 @@
 
 
 -->
-<h1>Hi there! My name is Nahshon, and I'm an <a href="https://linkedin.com/in/nahshonrison">IT Support Professional</a>😊</h1>
+<h1>Hi there! My name is Nahshon, and I'm an <a href="https://linkedin.com/in/nahshonrison">Entry Level CyberSecurity Professional</a>😊</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
