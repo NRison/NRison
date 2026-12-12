@@ -5,6 +5,24 @@
 -->
 <h1>Hi there! My name is Nahshon, and I'm an <a href="https://linkedin.com/in/nahshonrison">Entry Level CyberSecurity Professional</a>😊</h1>
 
+<h2>👨‍💻 CyberSecurity Projects:</h2>
+
+- <b>Python Projects (Basic Projects)</b>
+  -[Port Scanner]
+  -[AI Guardrail Project]
+
+
+
+- <b>Linux Projects (Basic Projects)</b>
+  -[Working With Files]
+
+
+
+- <b>SQL Projects (Basic Projects)</b>
+  -[Working With Data/Tables]
+
+
+
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>Virtual Machine (Microsoft Azure Set Up and Test)</b>
