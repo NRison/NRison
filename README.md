@@ -28,7 +28,7 @@
   -[Working With Data/Tables]
 
 
-- <b> Case Studies (Documentation/Non-Tech)<b>
+- <b> Case Studies (Documentation/Log Interpretation)<b>
 
   -[DNS ICMP Traffic Analysis](https://github.com/NRison/dns-icmp-traffic-analysis)
   
