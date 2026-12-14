@@ -30,7 +30,8 @@
 
 - <b> Case Studies (Documentation/Non-Tech)<b>
 
-      -[DNS ICMP Traffic Analysis]
+      -[DNS ICMP Traffic Analysis](https://github.com/NRison/dns-icmp-traffic-analysis)
+  
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
