@@ -28,6 +28,9 @@
   -[Working With Data/Tables]
 
 
+- <b> Case Studies (Documentation/Non-Tech)<b>
+
+      -[DNS ICMP Traffic Analysis]
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
