@@ -27,6 +27,8 @@
 
 - <b>SQL Projects (Basic Projects)</b>
 
+  -[**Facets Healthcare UAT SQL Case Study**](https://github.com/NRison/Facets-Healthcare-UAT-SQL-Case-Study)
+
   -[**SQL Server Installation and Troubleshooting**](https://github.com/NRison/SQL-Server-2025-Installation-and-Troubleshooting)
 
   -[**Basic SQL Exercises**](https://github.com/NRison/SQL-Basic-Exercises)
