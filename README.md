@@ -29,6 +29,8 @@
 
   -[**SQL Server Installation and Troubleshooting**](https://github.com/NRison/SQL-Server-2025-Installation-and-Troubleshooting)
 
+  -[**Basic SQL Exercises**](https://github.com/NRison/SQL-Basic-Exercises)
+
   -[Working With Data/Tables]
 
 
