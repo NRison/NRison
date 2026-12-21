@@ -7,7 +7,7 @@
 
 <h2>👨‍💻 CyberSecurity Projects:(IN PROGRESS) </h2>
 
-- <b>Python Projects (Basic Projects)</b>
+- <b>Python Projects </b>
 
   -[**Basic Packet Sniffer**](https://github.com/NRison/Basic-Packet-Sniffer)
 
@@ -17,7 +17,7 @@
 
 
 
-- <b>Linux Projects (Basic Projects)</b>
+- <b>Linux Projects </b>
 
   -[Working With Files]
 
@@ -25,7 +25,7 @@
 
 
 
-- <b>SQL Projects (Basic Projects)</b>
+- <b>SQL Projects </b>
 
   -[**Facets Healthcare UAT SQL Case Study**](https://github.com/NRison/Facets-Healthcare-UAT-SQL-Case-Study)
 
