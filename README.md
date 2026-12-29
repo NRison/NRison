@@ -11,6 +11,8 @@
 
   -[**Basic Packet Sniffer**](https://github.com/NRison/Basic-Packet-Sniffer)
 
+  -[**Python Top 10 Basics**](https://github.com/NRison/Python-Top-10-Basics)
+
   -[Port Scanner]
 
   -[AI Guardrail Project]
